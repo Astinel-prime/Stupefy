@@ -1,12 +1,9 @@
-#!/usr/bin/env node
-
 import { Command } from "commander";
 import { readFileSync } from "node:fs";
 import { registerCommands } from "./commands/index.js";
 
 /**
  * Creates and configures the Stupefy CLI program.
- *
  * @returns Configured Commander program.
  */
 export function createProgram(): Command {
@@ -33,9 +30,6 @@ export function createProgram(): Command {
   program.addHelpText("beforeAll", "\nWelcome to Stupefy!\n");
 
   registerCommands(program);
-  program.on("command:*", (operands: string[]) => {
-    program.error(`error: unknown command '${operands[0]}'`);
-  });
 
   return program;
 }
