@@ -1,10 +1,10 @@
 <div align="center">
 
-# ⚡ Stupefy
+# Stupefy ヾ(≧▽≦*)o
 
 **Write in Markdown. Publish beautifully.**
 
-A modular, Markdown-first static site generator built in TypeScript and Node.js during **OpenCode '26** (13 Dec 2026 – 17 Jan 2027) and maintained beyond it.
+A modular, Markdown-first static site generator built in TypeScript and Node.js during **OpenCode '26** (13 Dec 2026 – 17 Jan 2027) and maintained beyond it. ☆\*: .｡. o(≧▽≦)o .｡.:\*☆
 
 <p>
   <a href="https://github.com/opencodeiiita/Stupefy/actions/workflows/ci.yml">
@@ -23,11 +23,11 @@ A modular, Markdown-first static site generator built in TypeScript and Node.js 
 </p>
 
 <p>
-  <a href="#-quickstart">Quickstart</a> •
-  <a href="#-architecture--packages">Packages</a> •
-  <a href="#-contributing-opencode-26">OpenCode '26</a> •
-  <a href="#-mentor">Mentor</a> •
-  <a href="#-contributors">Contributors</a>
+  <a href="#quickstart">Quickstart</a> •
+  <a href="#architecture--packages">Packages</a> •
+  <a href="#contributing-opencode-26">OpenCode '26</a> •
+  <a href="#mentor">Mentor</a> •
+  <a href="#contributors">Contributors</a>
 </p>
 
 </div>
@@ -35,11 +35,11 @@ A modular, Markdown-first static site generator built in TypeScript and Node.js 
 ---
 
 > [!NOTE]
-> Stupefy is currently in active open-source development for **OpenCode '26** (target release `v0.1.0`). Check the open issues and [CONTRIBUTING.md](CONTRIBUTING.md) to jump in!
+> Stupefy is currently in active open-source development for **OpenCode '26** (target release `v0.1.0`). Check the open issues and [CONTRIBUTING.md](CONTRIBUTING.md) to jump in! ⊂((・▽・))⊃
 
-## 🚀 Quickstart
+## Quickstart
 
-> **Prerequisites:** Node.js (Active or Maintenance LTS, see `.nvmrc`) and `pnpm`.
+> **Prerequisites:** Node.js (Active or Maintenance LTS, see `.nvmrc`) and `pnpm`. (•̀ᴗ•́)و ̑̑
 
 ```bash
 git clone https://github.com/opencodeiiita/Stupefy.git
@@ -49,14 +49,14 @@ pnpm build
 pnpm test
 ```
 
-Run the CLI locally from the workspace once implemented:
+Run the CLI locally from the workspace once implemented: ヽ(・∀・)ﾉ
 
 ```bash
 pnpm --filter @stupefy/cli exec stupefy --help
 ```
 
 <details>
-<summary>🛠️ All workspace commands & repository layout</summary>
+<summary>All workspace commands & repository layout (つ✧ω✧)つ</summary>
 
 ### Available Scripts
 
@@ -87,7 +87,9 @@ stupefy/
 
 ---
 
-## 🧱 Architecture & Packages
+## Architecture & Packages
+
+Everything is neatly split into focused workspace packages: (๑•̀ㅂ•́)و✧
 
 | Package               | Responsibility                                                            |
 | --------------------- | ------------------------------------------------------------------------- |
@@ -98,7 +100,7 @@ stupefy/
 | `@stupefy/dev-server` | Local HTTP server, Chokidar watcher, WebSocket live reload                |
 | `@stupefy/shared`     | Shared TypeScript contracts, constants, and utilities                     |
 
-### Docs
+### Docs φ(゜▽゜\*)♪
 
 - [Architecture Overview](docs/architecture.md) _(package boundaries + 5 pipeline diagrams)_
 - [Getting Started](docs/getting-started.md)
@@ -106,7 +108,9 @@ stupefy/
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
+
+Powered by modern, battle-tested tooling: ヽ(o^ ^o)ﾉ
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -121,18 +125,22 @@ stupefy/
 
 ---
 
-## 🏆 Contributing (OpenCode '26)
+## Contributing (OpenCode '26)
+
+Let's build something awesome together! ٩(ˊᗜˋ\*)و
 
 1. **Register** at `events.geekhaven.in` and join `#stupefy` on the [OpenCode Discord server](https://discord.gg/W87xcfWYx).
 2. **Fork & clone** the repository, then verify `pnpm install && pnpm build && pnpm test`.
 3. **Pick an issue** (Open for All, Competitive, or comment to claim an available FCFS issue).
 4. **Open a PR** from your fork with **`Issue: #<number>` as the first line** of the description and a Conventional Commit title (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening your first PR, and please follow our [Code of Conduct](CODE_OF_CONDUCT.md) and [Security Policy](SECURITY.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening your first PR, and please follow our [Code of Conduct](CODE_OF_CONDUCT.md) and [Security Policy](SECURITY.md). (人 •͈ᴗ•͈)
 
 ---
 
-## 🧑‍🏫 Mentor
+## Mentor
+
+Say hi anytime in `#stupefy`! ( ´ ▽ ` )ﾉ
 
 | Name           | GitHub                                                 | Discord          | Community                                                         |
 | -------------- | ------------------------------------------------------ | ---------------- | ----------------------------------------------------------------- |
@@ -140,9 +148,9 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening your first PR, and please
 
 ---
 
-## 👥 Contributors
+## Contributors
 
-Thanks to everyone helping build Stupefy! See everyone's profile in [CONTRIBUTORS/](CONTRIBUTORS/).
+Thanks to everyone helping build Stupefy! See everyone's profile in [CONTRIBUTORS/](CONTRIBUTORS/). ＼(＾▽＾)／
 
 <a href="https://github.com/opencodeiiita/Stupefy/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=opencodeiiita/Stupefy" alt="Stupefy Contributors" />
@@ -151,5 +159,5 @@ Thanks to everyone helping build Stupefy! See everyone's profile in [CONTRIBUTOR
 ---
 
 <div align="center">
-  <sub>Licensed under <a href="LICENSE">MIT</a> • Built in the open during OpenCode '26</sub>
+  <sub>Licensed under <a href="LICENSE">MIT</a> • Built in the open during OpenCode '26 (ﾉ´ヮ`)ﾉ\*: ･ﾟ</sub>
 </div>
