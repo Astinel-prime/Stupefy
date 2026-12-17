@@ -39,14 +39,22 @@ Every issue carries exactly one type label:
 6. **Tests & docs:** Feature PRs must include tests (target >=80% line coverage for `core`, `markdown`, `renderer`); bug-fix PRs must include a regression test; UI/theme PRs must include screenshots.
 7. **AI assistance disclosure:** Disclose substantial AI assistance in the PR checklist.
 
-## 4. Engineering Standards
+## 4. Regarding AI usage
+
+AI SLOP WILL BE REJECTED.
+
+You are free to use AI for guidance, writing tests, or small helpers, but submissions with 0 human thought or understanding won't be accepted. Ask if you need help -- happy learning! ^_^
+
+Being dishonest about use of AI will result PR rejection and possibly lead penalties or a ban if repeated
+
+## 5. Engineering Standards
 
 - **Strict TypeScript:** ESM everywhere (`"type": "module"`), no `any` without an inline justification comment.
 - **Package boundaries:** `core` never imports from `cli`; `markdown` never imports from `renderer`; shared types live only in `@stupefy/shared`.
 - **Cross-platform paths:** Use `node:path` for filesystem paths and POSIX separators for URLs.
 - **TSDoc:** Document all exported functions, types, and classes.
 
-## 5. Support & Conduct
+## 6. Support & Conduct
 
 - Register at `events.geekhaven.in` and join the OpenCode Discord server for support in `#stupefy`.
 - All interactions are subject to the [Code of Conduct](CODE_OF_CONDUCT.md) and OpenCode '26 conduct rules (one account per person; no duplicate accounts, point farming, or claiming without working).
