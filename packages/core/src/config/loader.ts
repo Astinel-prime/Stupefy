@@ -46,7 +46,6 @@ export async function loadConfig(options?: LoadConfigOptions): Promise<StupefyCo
     if (!result) {
       throw new Error(`No configuration found at: ${configFilePath}`);
     }
-
     rawConfig = result.config;
   } else {
     const result = await explorer.search(projectRoot);
