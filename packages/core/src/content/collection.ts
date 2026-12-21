@@ -1,5 +1,3 @@
-/** Placeholder content collection builder (implemented during OpenCode '26). */
-export {};
 import { shouldIncludeContent, type ContentDocument } from "@stupefy/shared";
 
 /**
