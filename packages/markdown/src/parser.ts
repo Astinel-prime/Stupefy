@@ -36,7 +36,7 @@ export function createMarkdownProcessor(options: MarkdownProcessorOptions = {}):
     async process(markdown: string, sourcePath?: string): Promise<MarkdownProcessResult> {
       if (typeof markdown !== "string") {
         const location = sourcePath ? ` (${sourcePath})` : "";
-        throw new TypeError(`Makrdown input is expected to be string${location}`);
+        throw new TypeError(`Expected Markdown input to be a string${location}`);
       }
 
       try {
